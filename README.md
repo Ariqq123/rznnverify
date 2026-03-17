@@ -31,4 +31,8 @@ Output: `target/rznn-security-1.1.0.jar`
 
 ## Notes
 - Built against Paper API 1.20.4 (provided scope) on Java 17 — compatible with Paper 1.17+; should also run on modern Spigot forks, but Paper is recommended.
-- OP is only granted after successful PIN verification; failed or missing verification leaves the player non‑OP.
+- OP is only granted after successful PIN verification; failed or missing verification leaves the player non-OP.
+
+## Releases
+- Prebuilt jar: see GitHub Releases (e.g., tag `v1.1.0` includes `rznn-security-1.1.0.jar`).
+- Maven (GitHub Packages): repository `https://maven.pkg.github.com/Ariqq123/rznnverify` with coordinates `com.rznn:rznn-security:1.1.0` (provided scope).
