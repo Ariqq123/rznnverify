@@ -1,0 +1,11 @@
+name: RznnSecurity
+version: 1.1.0
+main: com.rznn.security.RznnSecurity
+api-version: 1.17
+
+commands:
+  rznnverify:
+    description: verify op pin
+    aliases: [verify]
+  rznnclear:
+    description: clear your pending OP PIN (use if you need a new one)
